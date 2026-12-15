@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T06:06:11.552Z",
+  "generatedAt": "2026-12-15T04:32:41.772Z",
   "minDate": "2026-10-02",
-  "maxDate": "2026-12-10",
-  "count": 430,
+  "maxDate": "2026-12-14",
+  "count": 431,
   "succeededCourts": [
     "New York Court of Appeals",
     "NY App. Div. — 1st Dept.",
@@ -14,6 +14,15 @@
   ],
   "errors": [],
   "opinions": [
+    {
+      "case_name": "People ex rel. Boksenbaum v Richards",
+      "docket": "2026 NY Slip Op 07355",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-14",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07355.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07355.pdf",
+      "summary": ""
+    },
     {
       "case_name": "AT&amp;amp;T Mobility Holdings, B.V. v Grupo Salinas Telecom, S.A. de C.V.",
       "docket": "2026 NY Slip Op 07333",
