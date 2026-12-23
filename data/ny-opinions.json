@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T17:02:07.990Z",
+  "generatedAt": "2026-12-23T22:37:07.755Z",
   "minDate": "2026-10-02",
-  "maxDate": "2026-12-22",
-  "count": 632,
+  "maxDate": "2026-12-23",
+  "count": 681,
   "succeededCourts": [
     "New York Court of Appeals",
     "NY App. Div. — 1st Dept.",
@@ -14,6 +14,1383 @@
   ],
   "errors": [],
   "opinions": [
+    {
+      "case_name": "5506-40 Linden Blvd Brooklyn, LLC v Linden 40, LLC",
+      "docket": "2026 NY Slip Op 07647",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07647.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07647.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "AA Med., P.C. v Keane",
+      "docket": "2026 NY Slip Op 07648",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07648.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07648.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Altamirano v Breuer",
+      "docket": "2026 NY Slip Op 07649",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07649.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07649.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Belotti v Cresthaven Owners, Inc.",
+      "docket": "2026 NY Slip Op 07650",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07650.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07650.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Block v Companion Life Ins. Co.",
+      "docket": "2026 NY Slip Op 07651",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07651.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07651.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Copacabana Realty, LLC v David McMahon Elec. Contr., Inc.",
+      "docket": "2026 NY Slip Op 07652",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07652.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07652.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "G.D. v City of New York",
+      "docket": "2026 NY Slip Op 07653",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07653.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07653.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Deutsche Bank Natl. Trust Co. v Laurenzano",
+      "docket": "2026 NY Slip Op 07654",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07654.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07654.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Doe v Garfinkel",
+      "docket": "2026 NY Slip Op 07655",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07655.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07655.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Equity Preserv. Funding, LLC v Landesman",
+      "docket": "2026 NY Slip Op 07656",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07656.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07656.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Extra Beauty Connection, Inc. v FedEx Corporate Servs., Inc.",
+      "docket": "2026 NY Slip Op 07657",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07657.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07657.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "J.F. v State of New York",
+      "docket": "2026 NY Slip Op 07658",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07658.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07658.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Genao v PGT Trucking, Inc.",
+      "docket": "2026 NY Slip Op 07659",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07659.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07659.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Georgiton v Five Towns Coll.",
+      "docket": "2026 NY Slip Op 07660",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07660.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07660.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Jackson v Chaps, Inc.",
+      "docket": "2026 NY Slip Op 07661",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07661.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07661.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Davis v Valentin",
+      "docket": "2026 NY Slip Op 07662",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07662.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07662.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Demerjian v Planning Bd. of Town/Vil. of Harrison",
+      "docket": "2026 NY Slip Op 07663",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07663.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07663.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Donahue v Hmidi",
+      "docket": "2026 NY Slip Op 07664",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07664.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07664.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Erickita E. (Raquel R.)",
+      "docket": "2026 NY Slip Op 07665",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07665.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07665.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Frederick Pfister Irrevocable Trust dated Dec. 4, 2002",
+      "docket": "2026 NY Slip Op 07666",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07666.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07666.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Hughes v Mahoney",
+      "docket": "2026 NY Slip Op 07667",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07667.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07667.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Hughes v Mahoney",
+      "docket": "2026 NY Slip Op 07668",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07668.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07668.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of John v Linton",
+      "docket": "2026 NY Slip Op 07669",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07669.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07669.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Kowalchick v Hernandez",
+      "docket": "2026 NY Slip Op 07670",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07670.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07670.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Krimitsos v Cognata",
+      "docket": "2026 NY Slip Op 07671",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07671.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07671.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Rzaca v City of New York",
+      "docket": "2026 NY Slip Op 07672",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07672.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07672.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Lilly G.V. (Inna P.)",
+      "docket": "2026 NY Slip Op 07673",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07673.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07673.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Valentin v Davis",
+      "docket": "2026 NY Slip Op 07674",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07674.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07674.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Wechsler v Simhoni",
+      "docket": "2026 NY Slip Op 07675",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07675.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07675.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Mulvaney v State of New York",
+      "docket": "2026 NY Slip Op 07676",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07676.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07676.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Nationstar Mtge., LLC v Devivo",
+      "docket": "2026 NY Slip Op 07677",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07677.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07677.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "NYCTL 1998-2 Trust v Izumrud Realty Corp.",
+      "docket": "2026 NY Slip Op 07678",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07678.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07678.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "NYCTL 2015-A Trust v Coral Realty Corp.",
+      "docket": "2026 NY Slip Op 07679",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07679.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07679.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "NYCTL 2018-A Trust v Izumrud Realty Corp.",
+      "docket": "2026 NY Slip Op 07680",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07680.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07680.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Odudukudu v Nassau County Police Dept.",
+      "docket": "2026 NY Slip Op 07681",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07681.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07681.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Parrales-Chaves v 127 Eckford Bay, LLC",
+      "docket": "2026 NY Slip Op 07682",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07682.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07682.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People ex rel. Padilla v Richards",
+      "docket": "2026 NY Slip Op 07683",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07683.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07683.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People ex rel. Slide v Kopp",
+      "docket": "2026 NY Slip Op 07684",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07684.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07684.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Abramov",
+      "docket": "2026 NY Slip Op 07685",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07685.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07685.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Allison",
+      "docket": "2026 NY Slip Op 07686",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07686.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07686.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Andrews",
+      "docket": "2026 NY Slip Op 07687",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07687.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07687.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Brunson",
+      "docket": "2026 NY Slip Op 07688",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07688.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07688.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Cabrera",
+      "docket": "2026 NY Slip Op 07689",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07689.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07689.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Delgado",
+      "docket": "2026 NY Slip Op 07690",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07690.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07690.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Ethridge",
+      "docket": "2026 NY Slip Op 07691",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07691.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07691.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Flores",
+      "docket": "2026 NY Slip Op 07692",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07692.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07692.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Hale",
+      "docket": "2026 NY Slip Op 07693",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07693.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07693.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Hall",
+      "docket": "2026 NY Slip Op 07694",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07694.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07694.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Hicks",
+      "docket": "2026 NY Slip Op 07695",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07695.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07695.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Jabbour",
+      "docket": "2026 NY Slip Op 07696",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07696.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07696.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Johnson",
+      "docket": "2026 NY Slip Op 07697",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07697.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07697.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Johnson",
+      "docket": "2026 NY Slip Op 07698",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07698.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07698.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Mais",
+      "docket": "2026 NY Slip Op 07699",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07699.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07699.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v McClure",
+      "docket": "2026 NY Slip Op 07700",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07700.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07700.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Neverson",
+      "docket": "2026 NY Slip Op 07701",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07701.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07701.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Pompey",
+      "docket": "2026 NY Slip Op 07702",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07702.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07702.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Preister",
+      "docket": "2026 NY Slip Op 07703",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07703.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07703.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Terry",
+      "docket": "2026 NY Slip Op 07704",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07704.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07704.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Bajwa",
+      "docket": "2026 NY Slip Op 07705",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07705.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07705.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "PNC Bank, N.A. v Paramhance",
+      "docket": "2026 NY Slip Op 07706",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07706.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07706.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Radushinsky v Uber Tech., Inc.",
+      "docket": "2026 NY Slip Op 07707",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07707.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07707.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Spataro v Lerner",
+      "docket": "2026 NY Slip Op 07708",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07708.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07708.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Spataro v Lerner",
+      "docket": "2026 NY Slip Op 07709",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07709.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07709.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Sultan v New York City Health &amp;amp; Hosps. Corp.",
+      "docket": "2026 NY Slip Op 07710",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07710.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07710.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Williams v City of New York",
+      "docket": "2026 NY Slip Op 07711",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07711.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07711.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Wilmington Trust N.A. v Caneva",
+      "docket": "2026 NY Slip Op 07712",
+      "court": "NY App. Div. — 2nd Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07712.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07712.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Hoover",
+      "docket": "2026 NY Slip Op 07570",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07570.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07570.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Kesterson",
+      "docket": "2026 NY Slip Op 07571",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07571.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07571.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Virtual Polymer Compounds, LLC v Wizard Works Prod. Dev. Co., Inc.",
+      "docket": "2026 NY Slip Op 07572",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07572.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07572.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "US Income Partners, LLC v Cypress Pointe FL Holdings, LLC",
+      "docket": "2026 NY Slip Op 07573",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07573.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07573.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Collins v Leonard&amp;#39;s Express, Inc.",
+      "docket": "2026 NY Slip Op 07574",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07574.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07574.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Bertino",
+      "docket": "2026 NY Slip Op 07575",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07575.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07575.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Teneyck",
+      "docket": "2026 NY Slip Op 07576",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07576.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07576.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Schneider",
+      "docket": "2026 NY Slip Op 07577",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07577.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07577.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Thomas",
+      "docket": "2026 NY Slip Op 07578",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07578.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07578.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Magnolia K. v Buffalo Pub. Schs.",
+      "docket": "2026 NY Slip Op 07579",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07579.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07579.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Village of Herkimer v Polidori",
+      "docket": "2026 NY Slip Op 07580",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07580.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07580.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Village of Herkimer v Celi",
+      "docket": "2026 NY Slip Op 07581",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07581.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07581.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Chamia N. J.",
+      "docket": "2026 NY Slip Op 07582",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07582.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07582.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Knapp v Hodgson Russ LLP",
+      "docket": "2026 NY Slip Op 07583",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07583.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07583.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Silverman v Tops Mkts., LLC",
+      "docket": "2026 NY Slip Op 07584",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07584.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07584.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Bishop v Napoli",
+      "docket": "2026 NY Slip Op 07585",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07585.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07585.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Wells Fargo Bank, N.A. v Griffith",
+      "docket": "2026 NY Slip Op 07586",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07586.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07586.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Wells Fargo Bank, N.A. v Griffith",
+      "docket": "2026 NY Slip Op 07587",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07587.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07587.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Christina S. v Kaleida Health",
+      "docket": "2026 NY Slip Op 07588",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07588.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07588.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Smith v King",
+      "docket": "2026 NY Slip Op 07589",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07589.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07589.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Amoia v Mckenna",
+      "docket": "2026 NY Slip Op 07590",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07590.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07590.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Mercedes B. (Nicholas B.)",
+      "docket": "2026 NY Slip Op 07591",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07591.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07591.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of VanParys v Harris-Madden",
+      "docket": "2026 NY Slip Op 07592",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07592.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07592.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v D&amp;#39;Avolio",
+      "docket": "2026 NY Slip Op 07593",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07593.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07593.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Dominick C. (David S.)",
+      "docket": "2026 NY Slip Op 07594",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07594.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07594.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Leyton v Muskopf",
+      "docket": "2026 NY Slip Op 07595",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07595.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07595.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Hove v State Univ. of N.Y. at Buffalo",
+      "docket": "2026 NY Slip Op 07596",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07596.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07596.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Lord Simon, LLC v City of Auburn",
+      "docket": "2026 NY Slip Op 07597",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07597.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07597.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Lorigo v Atwal",
+      "docket": "2026 NY Slip Op 07598",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07598.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07598.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Schenkel v Ontario County",
+      "docket": "2026 NY Slip Op 07599",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07599.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07599.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Bank of Am., N.A. v Beauchamp",
+      "docket": "2026 NY Slip Op 07600",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07600.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07600.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Parsons v Bianco",
+      "docket": "2026 NY Slip Op 07601",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07601.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07601.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Washington",
+      "docket": "2026 NY Slip Op 07602",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07602.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07602.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Prince-Nobel B. (Latasha B.)",
+      "docket": "2026 NY Slip Op 07603",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07603.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07603.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Patience T. (Latasha B.)",
+      "docket": "2026 NY Slip Op 07604",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07604.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07604.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Faith B. (Latasha B.)",
+      "docket": "2026 NY Slip Op 07605",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07605.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07605.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Cherish M. (Latasha B.)",
+      "docket": "2026 NY Slip Op 07606",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07606.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07606.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Halligan v Town of Greece",
+      "docket": "2026 NY Slip Op 07607",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07607.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07607.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Federman v Town of Lorraine",
+      "docket": "2026 NY Slip Op 07608",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07608.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07608.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "PM-04 Doe v State of New York",
+      "docket": "2026 NY Slip Op 07609",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07609.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07609.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Jeremeel A. v John R. Oishei Children&amp;#39;s Hosp.",
+      "docket": "2026 NY Slip Op 07610",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07610.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07610.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Copelin v Town of Lewiston",
+      "docket": "2026 NY Slip Op 07611",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07611.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07611.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Lanoce",
+      "docket": "2026 NY Slip Op 07612",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07612.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07612.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Waldron",
+      "docket": "2026 NY Slip Op 07613",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07613.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07613.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "O&amp;#39;Connor v S&amp;amp;S Constr. of W. N.Y., Inc.",
+      "docket": "2026 NY Slip Op 07614",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07614.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07614.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Gyang v Martuscello",
+      "docket": "2026 NY Slip Op 07615",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07615.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07615.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Crandall",
+      "docket": "2026 NY Slip Op 07616",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07616.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07616.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Sweat",
+      "docket": "2026 NY Slip Op 07617",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07617.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07617.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of State of New York v Donald G.",
+      "docket": "2026 NY Slip Op 07618",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07618.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07618.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Ames",
+      "docket": "2026 NY Slip Op 07619",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07619.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07619.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Wynn",
+      "docket": "2026 NY Slip Op 07620",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07620.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07620.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Zachery A. B.",
+      "docket": "2026 NY Slip Op 07621",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07621.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07621.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Dobbs",
+      "docket": "2026 NY Slip Op 07622",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07622.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07622.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Taylor v Barnes",
+      "docket": "2026 NY Slip Op 07623",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07623.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07623.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Hafner v Burden &amp;amp; Hansen, LLC",
+      "docket": "2026 NY Slip Op 07624",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07624.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07624.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Cumberland v Martuscello",
+      "docket": "2026 NY Slip Op 07625",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07625.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07625.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Dueppengiesser",
+      "docket": "2026 NY Slip Op 07626",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07626.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07626.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Federal Natl. Mtge. Assn. v Buczek",
+      "docket": "2026 NY Slip Op 07627",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07627.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07627.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Goodson v Martuscello",
+      "docket": "2026 NY Slip Op 07628",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07628.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07628.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Wolfe v Kirk",
+      "docket": "2026 NY Slip Op 07629",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07629.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07629.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Clavijo",
+      "docket": "2026 NY Slip Op 07630",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07630.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07630.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Morgan v City of Utica",
+      "docket": "2026 NY Slip Op 07631",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07631.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07631.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Irish Cultural &amp;amp; Historical Socy. of the Mohawk Val. v Maxwell",
+      "docket": "2026 NY Slip Op 07632",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07632.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07632.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Levi C. (Alexisa M.C.)",
+      "docket": "2026 NY Slip Op 07633",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07633.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07633.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People ex rel. Anderson v Wolcott",
+      "docket": "2026 NY Slip Op 07634",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07634.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07634.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Phipps v Town of Starkey",
+      "docket": "2026 NY Slip Op 07635",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07635.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07635.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Astacio",
+      "docket": "2026 NY Slip Op 07636",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07636.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07636.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Brown",
+      "docket": "2026 NY Slip Op 07637",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07637.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07637.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Bader",
+      "docket": "2026 NY Slip Op 07638",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07638.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07638.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Coleman",
+      "docket": "2026 NY Slip Op 07639",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07639.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07639.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Amira",
+      "docket": "2026 NY Slip Op 07640",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07640.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07640.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Fiske",
+      "docket": "2026 NY Slip Op 07641",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07641.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07641.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Galbo",
+      "docket": "2026 NY Slip Op 07642",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07642.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07642.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of McCollum",
+      "docket": "2026 NY Slip Op 07643",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07643.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07643.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Pavone",
+      "docket": "2026 NY Slip Op 07644",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07644.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07644.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Tully",
+      "docket": "2026 NY Slip Op 07645",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07645.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07645.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Tucker",
+      "docket": "2026 NY Slip Op 07646",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07646.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07646.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Wilson",
+      "docket": "2026 NY Slip Op 07713",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07713.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07713.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Davis",
+      "docket": "2026 NY Slip Op 07714",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07714.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07714.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Taylor",
+      "docket": "2026 NY Slip Op 07715",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07715.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07715.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Langevin",
+      "docket": "2026 NY Slip Op 07716",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07716.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07716.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "S.P. v M.P.",
+      "docket": "2026 NY Slip Op 07717",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07717.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07717.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Edworthy v Village of Whitesboro",
+      "docket": "2026 NY Slip Op 07718",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07718.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07718.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Ryan v Cunningham",
+      "docket": "2026 NY Slip Op 07719",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07719.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07719.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Ryan v Cunningham",
+      "docket": "2026 NY Slip Op 07720",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07720.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07720.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Masci v Romero",
+      "docket": "2026 NY Slip Op 07721",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07721.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07721.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Loehr v Durand",
+      "docket": "2026 NY Slip Op 07722",
+      "court": "NY App. Div. — 4th Dept.",
+      "date": "2026-12-23",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07722.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07722.pdf",
+      "summary": ""
+    },
     {
       "case_name": "50 Murray St. Acquisition LLC v Ernst Klein 6th Ave. Foods Inc.,",
       "docket": "2026 NY Slip Op 07539",
@@ -4422,942 +5799,6 @@
       "date": "2026-12-01",
       "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07108.shtml",
       "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07108.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Target Corp. v County of Monroe Indus. Dev. Agency",
-      "docket": "2026 NY Slip Op 06899",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06899.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06899.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v McPhail",
-      "docket": "2026 NY Slip Op 06900",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06900.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06900.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Essenmacher v Gary Kiser Trucking, Inc.",
-      "docket": "2026 NY Slip Op 06901",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06901.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06901.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Essenmacher v Gary Kiser Trucking, Inc.",
-      "docket": "2026 NY Slip Op 06902",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06902.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06902.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Jayden B. (Darcie C.)",
-      "docket": "2026 NY Slip Op 06903",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06903.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06903.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Starowitz v Star Growers Farm, LLC",
-      "docket": "2026 NY Slip Op 06904",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06904.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06904.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Cecere v Canisius Univ.",
-      "docket": "2026 NY Slip Op 06905",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06905.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06905.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Starowitz v Star Growers Farm, LLC",
-      "docket": "2026 NY Slip Op 06906",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06906.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06906.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Irwin v Charron",
-      "docket": "2026 NY Slip Op 06907",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06907.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06907.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Getman",
-      "docket": "2026 NY Slip Op 06908",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06908.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06908.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Erie Ins. Co. of N.Y. v Town of Venice",
-      "docket": "2026 NY Slip Op 06909",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06909.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06909.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Ava K. (Michael G.)",
-      "docket": "2026 NY Slip Op 06910",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06910.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06910.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Steven K. (Michael G.)",
-      "docket": "2026 NY Slip Op 06911",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06911.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06911.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Ava K. (Michael G.)",
-      "docket": "2026 NY Slip Op 06912",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06912.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06912.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Steven K. (Michael G.)",
-      "docket": "2026 NY Slip Op 06913",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06913.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06913.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Dominick S. Jacobson",
-      "docket": "2026 NY Slip Op 06914",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06914.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06914.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Jacobson",
-      "docket": "2026 NY Slip Op 06915",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06915.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06915.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Jacobson",
-      "docket": "2026 NY Slip Op 06916",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06916.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06916.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Hartsfield v Smith",
-      "docket": "2026 NY Slip Op 06917",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06917.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06917.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Ronald K. (Rene S.)",
-      "docket": "2026 NY Slip Op 06918",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06918.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06918.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Herbert v Martuscello",
-      "docket": "2026 NY Slip Op 06919",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06919.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06919.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Coffin",
-      "docket": "2026 NY Slip Op 06920",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06920.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06920.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Calder",
-      "docket": "2026 NY Slip Op 06921",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06921.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06921.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Alabadi v Poole",
-      "docket": "2026 NY Slip Op 06922",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06922.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06922.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Ratava, LLC v Utica First Ins. Co.",
-      "docket": "2026 NY Slip Op 06923",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06923.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06923.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Harrison v Hill",
-      "docket": "2026 NY Slip Op 06924",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06924.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06924.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Anita Stevens-Swan Humane Socy. v Harvey",
-      "docket": "2026 NY Slip Op 06925",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06925.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06925.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Smith v Jett",
-      "docket": "2026 NY Slip Op 06926",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-20",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06926.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06926.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Metcalf v County of Erie",
-      "docket": "2026 NY Slip Op 06612",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06612.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06612.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Metcalf v County of Erie",
-      "docket": "2026 NY Slip Op 06613",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06613.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06613.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Curry",
-      "docket": "2026 NY Slip Op 06614",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06614.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06614.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Krystal F.C. v Nicholas A.C.",
-      "docket": "2026 NY Slip Op 06615",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06615.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06615.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Clean &amp;amp; Green CNG Tech. Corp. v Diversified Erection Servs.",
-      "docket": "2026 NY Slip Op 06616",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06616.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06616.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Clean &amp;amp; Green CNG Tech. Corp. v Diversified Erection Servs.",
-      "docket": "2026 NY Slip Op 06617",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06617.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06617.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Hamilton v Baer",
-      "docket": "2026 NY Slip Op 06618",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06618.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06618.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Shearing v Town of Gates",
-      "docket": "2026 NY Slip Op 06619",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06619.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06619.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Baich v Huron Group, Inc.",
-      "docket": "2026 NY Slip Op 06620",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06620.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06620.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Baich v Huron Group, Inc.",
-      "docket": "2026 NY Slip Op 06621",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06621.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06621.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Swem",
-      "docket": "2026 NY Slip Op 06622",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06622.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06622.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Gianna A.",
-      "docket": "2026 NY Slip Op 06623",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06623.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06623.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of John P. v State of New York",
-      "docket": "2026 NY Slip Op 06624",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06624.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06624.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Tessy Plastics Corp. v New York State Div. of Human Rights",
-      "docket": "2026 NY Slip Op 06625",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06625.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06625.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Travis",
-      "docket": "2026 NY Slip Op 06626",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06626.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06626.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Keybank, N.A. v Unknown Successor Trustee(s) of Gay Dygert",
-      "docket": "2026 NY Slip Op 06627",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06627.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06627.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Pine View Circle, LLC v Atherton",
-      "docket": "2026 NY Slip Op 06628",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06628.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06628.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Jorgensen",
-      "docket": "2026 NY Slip Op 06629",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06629.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06629.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Jeremy M. B. v Jennifer M. H.",
-      "docket": "2026 NY Slip Op 06630",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06630.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06630.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Sapp v Greene",
-      "docket": "2026 NY Slip Op 06631",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06631.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06631.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Robert Basil Motors, Inc. v Ball",
-      "docket": "2026 NY Slip Op 06632",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06632.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06632.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Myers",
-      "docket": "2026 NY Slip Op 06633",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06633.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06633.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Pryor",
-      "docket": "2026 NY Slip Op 06634",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06634.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06634.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Young",
-      "docket": "2026 NY Slip Op 06635",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06635.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06635.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Bergeron",
-      "docket": "2026 NY Slip Op 06636",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06636.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06636.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Hurlburt",
-      "docket": "2026 NY Slip Op 06637",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06637.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06637.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Rafferty",
-      "docket": "2026 NY Slip Op 06638",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06638.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06638.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Jordan",
-      "docket": "2026 NY Slip Op 06639",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06639.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06639.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People ex rel. Swan v New York State Dept. of Corr. &amp;amp; Community Supervision",
-      "docket": "2026 NY Slip Op 06640",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06640.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06640.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Pulley v Mike Basil Motors, Inc.",
-      "docket": "2026 NY Slip Op 06641",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06641.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06641.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Sharpe v Peterson",
-      "docket": "2026 NY Slip Op 06642",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06642.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06642.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Jones",
-      "docket": "2026 NY Slip Op 06643",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06643.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06643.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Thomas",
-      "docket": "2026 NY Slip Op 06644",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06644.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06644.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Diaz",
-      "docket": "2026 NY Slip Op 06645",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06645.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06645.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Draper",
-      "docket": "2026 NY Slip Op 06646",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06646.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06646.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Thomas",
-      "docket": "2026 NY Slip Op 06647",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06647.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06647.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Mckenrick v Pierce",
-      "docket": "2026 NY Slip Op 06648",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06648.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06648.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Pierce v Pierce",
-      "docket": "2026 NY Slip Op 06649",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06649.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06649.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Redmond v LIFEplan CCO NY, LLC",
-      "docket": "2026 NY Slip Op 06650",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06650.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06650.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Greer",
-      "docket": "2026 NY Slip Op 06651",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06651.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06651.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Cruz",
-      "docket": "2026 NY Slip Op 06652",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06652.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06652.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Guillory",
-      "docket": "2026 NY Slip Op 06653",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06653.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06653.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Johnson",
-      "docket": "2026 NY Slip Op 06654",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06654.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06654.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Caufield",
-      "docket": "2026 NY Slip Op 06655",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06655.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06655.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Caufield",
-      "docket": "2026 NY Slip Op 06656",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06656.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06656.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Gonzalez",
-      "docket": "2026 NY Slip Op 06657",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06657.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06657.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Ghingoree",
-      "docket": "2026 NY Slip Op 06658",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06658.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06658.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Huang v State of New York",
-      "docket": "2026 NY Slip Op 06659",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06659.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06659.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Jones v State of New York",
-      "docket": "2026 NY Slip Op 06660",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06660.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06660.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Chamberlain v Parise Props., LLC",
-      "docket": "2026 NY Slip Op 06661",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06661.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06661.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Hunt",
-      "docket": "2026 NY Slip Op 06662",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06662.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06662.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Doe v Williamsville Cent. Sch. Dist.",
-      "docket": "2026 NY Slip Op 06663",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06663.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06663.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Ansbrow v Rochester City Sch. Dist.",
-      "docket": "2026 NY Slip Op 06664",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06664.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06664.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Akbar",
-      "docket": "2026 NY Slip Op 06665",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06665.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06665.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Velazquez",
-      "docket": "2026 NY Slip Op 06666",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06666.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06666.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Castro v Hawkins",
-      "docket": "2026 NY Slip Op 06667",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06667.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06667.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Mensah v Griffiths",
-      "docket": "2026 NY Slip Op 06668",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06668.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06668.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Mensah v Griffiths",
-      "docket": "2026 NY Slip Op 06669",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06669.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06669.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Esch v Wooten",
-      "docket": "2026 NY Slip Op 06670",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06670.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06670.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Valentino v LaPorta",
-      "docket": "2026 NY Slip Op 06671",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06671.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06671.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Baska",
-      "docket": "2026 NY Slip Op 06672",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06672.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06672.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Goldstein",
-      "docket": "2026 NY Slip Op 06673",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06673.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06673.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Collins",
-      "docket": "2026 NY Slip Op 06674",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06674.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06674.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Streeter",
-      "docket": "2026 NY Slip Op 06748",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06748.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06748.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Patterson",
-      "docket": "2026 NY Slip Op 06749",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06749.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06749.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Goodwin",
-      "docket": "2026 NY Slip Op 06750",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06750.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06750.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Matter of Loehr v Durand",
-      "docket": "2026 NY Slip Op 06751",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06751.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06751.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Bieber v Town of Hamburg",
-      "docket": "2026 NY Slip Op 06752",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06752.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06752.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Carrier Corp. v Allstate Ins. Co.",
-      "docket": "2026 NY Slip Op 06753",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06753.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06753.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Carrier Corp. v Allstate Ins. Co.",
-      "docket": "2026 NY Slip Op 06754",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06754.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06754.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Ryan v Cunningham",
-      "docket": "2026 NY Slip Op 06755",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06755.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06755.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Lavine v Lafayette Cent. Sch. Dist.",
-      "docket": "2026 NY Slip Op 06756",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06756.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06756.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Fegley v Raymond Corp.",
-      "docket": "2026 NY Slip Op 06757",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06757.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06757.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "Dickey v Prevost",
-      "docket": "2026 NY Slip Op 06758",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06758.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06758.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Angona",
-      "docket": "2026 NY Slip Op 06759",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06759.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06759.pdf",
-      "summary": ""
-    },
-    {
-      "case_name": "People v Polite",
-      "docket": "2026 NY Slip Op 06760",
-      "court": "NY App. Div. — 4th Dept.",
-      "date": "2026-11-13",
-      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06760.shtml",
-      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_06760.pdf",
       "summary": ""
     },
     {
