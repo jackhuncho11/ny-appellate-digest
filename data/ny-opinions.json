@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T17:44:11.800Z",
+  "generatedAt": "2026-12-29T23:08:49.590Z",
   "minDate": "2026-10-02",
-  "maxDate": "2026-12-24",
-  "count": 712,
+  "maxDate": "2026-12-29",
+  "count": 732,
   "succeededCourts": [
     "New York Court of Appeals",
     "NY App. Div. — 1st Dept.",
@@ -14,6 +14,186 @@
   ],
   "errors": [],
   "opinions": [
+    {
+      "case_name": "Anonymous v Cosby",
+      "docket": "2026 NY Slip Op 07754",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07754.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07754.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Board of Mgrs. of the 135 W. 52nd St. Condominium v 135 W. 52nd St. Owner LLC",
+      "docket": "2026 NY Slip Op 07755",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07755.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07755.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of S.C. (A.M.&amp;mdash;E.T.)",
+      "docket": "2026 NY Slip Op 07756",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07756.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07756.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of S.J v Rosanna C.",
+      "docket": "2026 NY Slip Op 07757",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07757.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07757.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Finkelstein v Bank of N.Y. Mellon",
+      "docket": "2026 NY Slip Op 07758",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07758.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07758.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Islam v Zia",
+      "docket": "2026 NY Slip Op 07759",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07759.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07759.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Leban v McGee Amusements Inc.",
+      "docket": "2026 NY Slip Op 07760",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07760.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07760.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Lebtahi v Whitener",
+      "docket": "2026 NY Slip Op 07761",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07761.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07761.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Legare v City of New York",
+      "docket": "2026 NY Slip Op 07762",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07762.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07762.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of C. M.",
+      "docket": "2026 NY Slip Op 07763",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07763.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07763.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Martins v City of New York",
+      "docket": "2026 NY Slip Op 07764",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07764.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07764.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "McIntyre v NewYork-Presbyterian Global Servs., LLC",
+      "docket": "2026 NY Slip Op 07765",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07765.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07765.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "McLean v Ashland, LLC",
+      "docket": "2026 NY Slip Op 07766",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07766.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07766.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of R.P. v J.S.C.",
+      "docket": "2026 NY Slip Op 07767",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07767.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07767.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Sanchez",
+      "docket": "2026 NY Slip Op 07768",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07768.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07768.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Dyrell G.",
+      "docket": "2026 NY Slip Op 07769",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07769.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07769.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "People v Abreu",
+      "docket": "2026 NY Slip Op 07770",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07770.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07770.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of J. R. v K. P.",
+      "docket": "2026 NY Slip Op 07771",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07771.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07771.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of R.L. (R.L.)",
+      "docket": "2026 NY Slip Op 07772",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07772.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07772.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Rodriguez v Hudson Meridian Constr. Group LLC",
+      "docket": "2026 NY Slip Op 07773",
+      "court": "NY App. Div. — 1st Dept.",
+      "date": "2026-12-29",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07773.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07773.pdf",
+      "summary": ""
+    },
     {
       "case_name": "People v Miner",
       "docket": "2026 NY Slip Op 07724",
