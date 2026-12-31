@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T11:56:59.661Z",
+  "generatedAt": "2026-12-31T19:40:12.301Z",
   "minDate": "2026-10-02",
-  "maxDate": "2026-12-30",
-  "count": 803,
+  "maxDate": "2026-12-31",
+  "count": 828,
   "succeededCourts": [
     "New York Court of Appeals",
     "NY App. Div. — 1st Dept.",
@@ -14,6 +14,231 @@
   ],
   "errors": [],
   "opinions": [
+    {
+      "case_name": "People v Sorbara",
+      "docket": "2026 NY Slip Op 07845",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07845.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07845.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Dudla",
+      "docket": "2026 NY Slip Op 07846",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07846.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07846.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Matthew J. v Breanne J.",
+      "docket": "2026 NY Slip Op 07847",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07847.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07847.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Stewart KK. v Kaitlyn LL.",
+      "docket": "2026 NY Slip Op 07848",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07848.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07848.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Patrick AA. v McDonald",
+      "docket": "2026 NY Slip Op 07849",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07849.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07849.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Deron KK. v Mariah LL.",
+      "docket": "2026 NY Slip Op 07850",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07850.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07850.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Rivers v ECRNC LLC",
+      "docket": "2026 NY Slip Op 07851",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07851.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07851.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "HSBC Bank USA, N.A. v Nussinow",
+      "docket": "2026 NY Slip Op 07852",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07852.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07852.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Simons v New York State Envtl. Facilities Corp.",
+      "docket": "2026 NY Slip Op 07853",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07853.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07853.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Stewart v Roberts",
+      "docket": "2026 NY Slip Op 07854",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07854.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07854.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Theriault-Landstrom v Stewart&amp;#39;s Shops Corp.",
+      "docket": "2026 NY Slip Op 07855",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07855.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07855.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Kashou Enters., Inc. v Colton Constr., LLC",
+      "docket": "2026 NY Slip Op 07856",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07856.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07856.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Chun)",
+      "docket": "2026 NY Slip Op 07857",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07857.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07857.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Cohen)",
+      "docket": "2026 NY Slip Op 07858",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07858.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07858.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Jansen-Corn)",
+      "docket": "2026 NY Slip Op 07859",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07859.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07859.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Kau)",
+      "docket": "2026 NY Slip Op 07860",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07860.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07860.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Ryberg)",
+      "docket": "2026 NY Slip Op 07861",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07861.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07861.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Gardner",
+      "docket": "2026 NY Slip Op 07862",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07862.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07862.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Hofmann",
+      "docket": "2026 NY Slip Op 07863",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07863.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07863.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Jaffe",
+      "docket": "2026 NY Slip Op 07864",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07864.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07864.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Magliochetti",
+      "docket": "2026 NY Slip Op 07865",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07865.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07865.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Oosterbaan",
+      "docket": "2026 NY Slip Op 07866",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07866.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07866.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Lee",
+      "docket": "2026 NY Slip Op 07867",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07867.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07867.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of Byrne",
+      "docket": "2026 NY Slip Op 07868",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07868.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07868.pdf",
+      "summary": ""
+    },
+    {
+      "case_name": "Matter of D&amp;#39;Alessandro",
+      "docket": "2026 NY Slip Op 07869",
+      "court": "NY App. Div. — 3rd Dept.",
+      "date": "2026-12-31",
+      "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07869.shtml",
+      "pdf_url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07869.pdf",
+      "summary": ""
+    },
     {
       "case_name": "American Tr. Ins. Co. v Quality Orthopedics &amp;amp; Complete Joint Care, P.C.",
       "docket": "2026 NY Slip Op 07774",
@@ -357,7 +582,7 @@
       "summary": ""
     },
     {
-      "case_name": "Osu v Department of Educ. of City of New York",
+      "case_name": "Osu v Department of Educ. of City of N.Y.",
       "docket": "2026 NY Slip Op 07812",
       "court": "NY App. Div. — 2nd Dept.",
       "date": "2026-12-30",
@@ -816,7 +1041,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of R.L. (R.L.)",
+      "case_name": "Matter of R.L., Jr. (R.L., Sr.)",
       "docket": "2026 NY Slip Op 07772",
       "court": "NY App. Div. — 1st Dept.",
       "date": "2026-12-29",
@@ -2508,7 +2733,7 @@
       "summary": ""
     },
     {
-      "case_name": "DeHayes (Velez) v Morningside Nursing &amp;amp; Rehabilitation Ctr.",
+      "case_name": "DeHayes v Morningside Nursing &amp;amp; Rehabilitation Ctr.",
       "docket": "2026 NY Slip Op 07542",
       "court": "NY App. Div. — 1st Dept.",
       "date": "2026-12-22",
@@ -2562,7 +2787,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Joubin v Bronx Dist. Attorney&amp;#39;s Office",
+      "case_name": "Matter of Joubin v Bronx Dist. Attorney&amp;#39;s Off.",
       "docket": "2026 NY Slip Op 07548",
       "court": "NY App. Div. — 1st Dept.",
       "date": "2026-12-22",
@@ -2706,7 +2931,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of C. v E.P.",
+      "case_name": "Matter of Shawn C. v Sandra E.P.",
       "docket": "2026 NY Slip Op 07564",
       "court": "NY App. Div. — 1st Dept.",
       "date": "2026-12-22",
@@ -3210,7 +3435,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Gerstenzang)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Gerstenzang)",
       "docket": "2026 NY Slip Op 07509",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-17",
@@ -3219,7 +3444,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Li)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Li)",
       "docket": "2026 NY Slip Op 07510",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-17",
@@ -4920,7 +5145,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Briolini)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Briolini)",
       "docket": "2026 NY Slip Op 07327",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-10",
@@ -4929,7 +5154,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Chopp)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Chopp)",
       "docket": "2026 NY Slip Op 07328",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-10",
@@ -4938,7 +5163,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Maiden)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Maiden)",
       "docket": "2026 NY Slip Op 07329",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-10",
@@ -4947,7 +5172,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Toygar)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Toygar)",
       "docket": "2026 NY Slip Op 07330",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-10",
@@ -6063,7 +6288,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Barboutis)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Barboutis)",
       "docket": "2026 NY Slip Op 07199",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-03",
@@ -6072,7 +6297,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Linehan)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Linehan)",
       "docket": "2026 NY Slip Op 07200",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-03",
@@ -6081,7 +6306,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Kondo)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Kondo)",
       "docket": "2026 NY Slip Op 07201",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-03",
@@ -6090,7 +6315,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Nolan)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Nolan)",
       "docket": "2026 NY Slip Op 07202",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-03",
@@ -6099,7 +6324,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Whitlock)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Whitlock)",
       "docket": "2026 NY Slip Op 07203",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-03",
@@ -6108,7 +6333,7 @@
       "summary": ""
     },
     {
-      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a. (Ripoli)",
+      "case_name": "Matter of Attorneys in Violation of Judiciary Law &amp;#167; 468-a (Ripoli)",
       "docket": "2026 NY Slip Op 07204",
       "court": "NY App. Div. — 3rd Dept.",
       "date": "2026-12-03",
